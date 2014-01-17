@@ -1,7 +1,13 @@
 The OSIAM Performance Tests are written in Java and are using Maven and JMeter for the setup and the Testplans.
 
 ## How to run the tests
-Laufen lassen auf Console
+
+After completing the [Installation](https://github.com/osiam/test-suites/wiki/Installation), you can run the performance tests by simply running Maven with the `verify` goal:
+
+```
+mvn verify
+```
+
 Laufen lassen mit IDE
 
 ### Choosing the target database
