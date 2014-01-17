@@ -68,6 +68,12 @@ Running the performance tests against remote targets will be supported soon.
 
 ## Retrieving test results
 
+The performance tests generate two files containing the test results:
+
+* raw JMeter results under `target/jmeter/results`
+* An HTML report under `target/jmeter-reports`
+
+
 ## How to add or extend tests
  Anlegen in Eclipse
 Erweitern des Tesplans
