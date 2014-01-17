@@ -1,9 +1,11 @@
 Chapters:
-- [User Object](https://github.com/osiam/connector4java/wiki/Working-with-user#user)
-- [User Object](https://github.com/osiam/connector4java/wiki/Working-with-user#user)
-- [User Object](https://github.com/osiam/connector4java/wiki/Working-with-user#user)
-- [User Object](https://github.com/osiam/connector4java/wiki/Working-with-user#user)
-- [User Object](https://github.com/osiam/connector4java/wiki/Working-with-user#user)
+- [Technology](https://github.com/osiam/test-suites/wiki/Performance-tests#technology)
+- [How to run the tests](https://github.com/osiam/test-suites/wiki/Performance-tests#how-to-run-the-tests)
+  - [Running the performance tests in your IDE](https://github.com/osiam/test-suites/wiki/Performance-tests#running-the-performance-tests-in-your-ide)
+  - [Choosing the target database](https://github.com/osiam/test-suites/wiki/Performance-tests#choosing-the-target-database)
+- [Retrieving test results](https://github.com/osiam/test-suites/wiki/Performance-tests#retrieving-test-results)
+- [How to add or extend tests](https://github.com/osiam/test-suites/wiki/Performance-tests#how-to-add-or-extend-tests)
+  - [Adding new tests](https://github.com/osiam/test-suites/wiki/Performance-tests#adding-new-tests)
 
 ## Technology
 
