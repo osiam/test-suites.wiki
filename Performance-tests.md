@@ -8,7 +8,21 @@ After completing the [Installation](https://github.com/osiam/test-suites/wiki/In
 mvn verify
 ```
 
-Laufen lassen mit IDE
+### Running the performance tests in your IDE
+
+To run the performance tests in your IDE you have to manually start the required components. First start the H2 database server:
+
+```
+mvn h2:spawn
+```
+
+**NOTE:** when running the performance tests in your IDE only the H2 database is supported at this time
+
+After that start the Jetty server:
+
+```
+mvn jetty:run -P ide
+```
 
 ### Choosing the target database
 
