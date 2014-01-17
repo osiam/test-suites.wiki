@@ -1,18 +1,40 @@
-* Used Technologie
+## Overview
 
 The OSIAM Performance Tests are written in Java and are using Maven and JMeter for the setup and the Testplans.
 
-
-* Wechseln zwischen h2 und postgres
-
-* Wie benutzen
+## How to run the tests
 Laufen lassen auf Console
 Laufen lassen mit IDE
 
-* Auswertung
+### Choosing the target database
 
-* Anleitung erstellung neuer Tests
+The performance tests can be run against a H2 or postgreSQL database.
+There are two Maven profiles that can be activated to choose the respective database:
+
+* local-h2 (activated by default)
+* local-postgres
+
+Both profiles will start a local Jetty server with the OSIAM server webapps deployed and configured to use the respective database.
+The profile `local-h2` will also start a local H2 database server listening on the default port and using an in-memory database.
+
+#### Examples
+
+Run against a local H2 database:
+```
+mvn verify [-P local-h2]
+```
+
+Run against a local postgreSQL database
+```
+mvn verify -P local-postgres:
+```
+
+Running the performance tests against remote targets will be supported soon.
+
+## Retrieving test results
+
+## How to add or extend tests
  Anlegen in Eclipse
 Erweitern des Tesplans
 
-* Anlegen/Erweitern der Testdaten
+## How to extend the test fixtures
