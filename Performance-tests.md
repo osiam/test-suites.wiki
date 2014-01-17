@@ -70,12 +70,21 @@ Running the performance tests against remote targets will be supported soon.
 
 The performance tests generate two files containing the test results:
 
-* raw JMeter results under `target/jmeter/results`
+* raw JMeter results (*.jtl) under `target/jmeter/results`
 * An HTML report under `target/jmeter-reports`
 
-
 ## How to add or extend tests
- Anlegen in Eclipse
-Erweitern des Tesplans
+
+To extend or change the tests edit the corresponding *.java source file and re-run the performance tests. To change the test plan issue the following command:
+
+```
+mvn package jmeter:gui
+```
+
+Then change the test plan as needed. See [Running the performance tests in your IDE](https://github.com/osiam/test-suites/wiki/Performance-tests#running-the-performance-tests-in-your-ide) if you want to test your changes right from the JMeter GUI.
+
+### Adding new tests
+
+
 
 ## How to extend the test fixtures
