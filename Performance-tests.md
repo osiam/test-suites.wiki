@@ -1,5 +1,3 @@
-## Overview
-
 The OSIAM Performance Tests are written in Java and are using Maven and JMeter for the setup and the Testplans.
 
 ## How to run the tests
