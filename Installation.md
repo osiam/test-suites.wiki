@@ -1,7 +1,24 @@
-If you want to run the OSIAM tests as "deployed" master version ([https://github.com/osiam/test-suites](https://github.com/osiam/test-suites)) all 
+Info:
+
+If you want to run the OSIAM tests as "deployed" master version all 
 dependencies will be loaded automatically from Maven. 
 
-I you want to run the tests as develop ([https://github.com/osiam/test-suites/tree/develop](https://github.com/osiam/test-suites/tree/develop)) you need to load and to install all depend SNAPSHOT projects by yourself.
+I you want to run the tests as develop you need to load and to install all depend SNAPSHOT projects by yourself.
+
+# Installing OSIAM Tests
+
+To do this please follow the described steps:
+
+(described for Linux)
+Open a console and go to the folder where you want to clone the repositories. Now copy the ssh key of the test project on github which can be found at [https://github.com/osiam/test-suites](https://github.com/osiam/test-suites)).
+
+Next clone the project:
+
+```
+git clone git@github.com:osiam/test-suites.git
+```
+
+# Installing depended projects
 
 To do this please follow the described steps:
 
