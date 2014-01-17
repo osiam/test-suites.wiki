@@ -103,9 +103,29 @@ Then extend the JMeter test plan. Issue the command:
 mvn package jmeter:gui
 ```
 
-In the JMeter GUI add a new Thread Group named after your test class. Set the following Options:
+Now open the JMeter test plan (test-suites/performance-tests/src/test/jmeter/OSIAM Performance Test.jmx).
 
-[WIP]
+
+**Info:** To make sure that cache doesn't modify the test results we always run a test a few time before the real time measuring starts. For this we add for every Thread a dry run thread which runs 3 times.
+
+In the JMeter GUI add a new Thread Group named after your test class. 
+
+ Edit -> Add -> Threads(Users) -> Thread Group
+
+In the Thread Group you can add a JUnit Request
+
+right click on the Thread Group -> Add -> Sampler -> JUnit Request
+
+Set the following Options:
+
+Dry Run Thread: Loop Count = 3
+Thread: Loop Count = 100
+
+JUnit Requests: 
+* activate "Search for JUnit 4 annotations"
+* In the Box classname: select/write the full name of your testclass
+* activate: Append runtime exceptions
+
 
 See [Running the performance tests in your IDE](https://github.com/osiam/test-suites/wiki/Performance-tests#running-the-performance-tests-in-your-ide) if you want to run your new test right from the JMeter GUI.
 
