@@ -8,11 +8,11 @@ To do this please follow the described steps:
 (described for Linux)
 Open a console and go to the folder where you want to clone the repositories. Now copy the ssh keys of the depending projects on github which can be found at [https://github.com/osiam](https://github.com/osiam).
 
-```
-- Sever / git@github.com:osiam/server.git
-- Scim-schema  / git@github.com:osiam/scim-schema.git
-- connector4java / git@github.com:osiam/connector4java.git
-```
+
+* Scim-schema: [https://github.com/osiam/scim-schema](https://github.com/osiam/scim-schema)
+* Sever: [https://github.com/osiam/server](https://github.com/osiam/server)
+* connector4java: [https://github.com/osiam/connector4java](https://github.com/osiam/connector4java)
+
 
 Next clone the projects:
 
@@ -29,3 +29,5 @@ with
 ```
 mvn clean install
 ```
+
+Now all projects are locally installed on your computer and your OSIAM test can connect to them.
