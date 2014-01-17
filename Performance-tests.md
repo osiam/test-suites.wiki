@@ -8,6 +8,8 @@ After completing the [Installation](https://github.com/osiam/test-suites/wiki/In
 mvn verify
 ```
 
+See [Retrieving test results](https://github.com/osiam/test-suites/wiki/Performance-tests#retrieving-test-results) where to find the generated data.
+
 ### Running the performance tests in your IDE
 
 To run the performance tests in your IDE you have to manually start the required components. First start the H2 database server:
