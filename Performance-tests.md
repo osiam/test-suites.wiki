@@ -119,6 +119,7 @@ right click on the Thread Group -> Add -> Sampler -> JUnit Request
 Set the following Options:
 
 Dry Run Thread: Loop Count = 3
+
 Thread: Loop Count = 100
 
 JUnit Requests: 
@@ -126,7 +127,6 @@ JUnit Requests:
 * In the Box classname: select/write the full name of your testclass
 * activate: Append runtime exceptions
 
+Make sure that the Threads setUp and tearDown are always the first and the last Thread in the Testplan.
 
-See [Running the performance tests in your IDE](https://github.com/osiam/test-suites/wiki/Performance-tests#running-the-performance-tests-in-your-ide) if you want to run your new test right from the JMeter GUI.
-
-## How to extend the test fixtures
+Now you can run your Test right from the JMeter GUI like in [Running the performance tests in your IDE](https://github.com/osiam/test-suites/wiki/Performance-tests#running-the-performance-tests-in-your-ide) described.
