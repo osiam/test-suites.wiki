@@ -1,6 +1,7 @@
 Chapters:
 - [Technology](https://github.com/osiam/test-suites/wiki/Performance-tests#technology)
 - [How to run the tests](https://github.com/osiam/test-suites/wiki/Performance-tests#how-to-run-the-tests)
+  - [Running the performance tests in the console] (https://github.com/osiam/test-suites/wiki/Performance-tests#running-the-performance-tests-in-the-console)
   - [Running the performance tests in your IDE](https://github.com/osiam/test-suites/wiki/Performance-tests#running-the-performance-tests-in-your-ide)
   - [Choosing the target database](https://github.com/osiam/test-suites/wiki/Performance-tests#choosing-the-target-database)
 - [Retrieving test results](https://github.com/osiam/test-suites/wiki/Performance-tests#retrieving-test-results)
