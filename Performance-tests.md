@@ -1,6 +1,7 @@
+* Used Technologie
 
-* Technologie
-JMeter und Mvn
+The OSIAM Performance Tests are written in Java and are using Maven and JMeter for the setup and the Testplans.
+
 
 * Wechseln zwischen h2 und postgres
 
