@@ -75,7 +75,7 @@ The performance tests generate two files containing the test results:
 
 ## How to add or extend tests
 
-To extend or change the tests edit the corresponding *.java source file and re-run the performance tests. To change the test plan issue the following command:
+To extend or change the tests edit the corresponding Java source file and re-run the performance tests. To change the test plan issue the following command:
 
 ```
 mvn package jmeter:gui
@@ -85,6 +85,28 @@ Then change the test plan as needed. See [Running the performance tests in your 
 
 ### Adding new tests
 
+To add a new test create a new Java source file named after your new test that extends `AbstractPerformanceTest` and add a `run()` method annotated with `@org.junit.Test`:
 
+```
+public class MyShinyNewPerformanceTest extends AbstractPerformanceTest {
+
+    @org.junit.Test
+    public void run(){
+        [...]
+    }
+}
+```
+
+Then extend the JMeter test plan. Issue the command:
+
+```
+mvn package jmeter:gui
+```
+
+In the JMeter GUI add a new Thread Group named after your test class. Set the following Options:
+
+[WIP]
+
+See [Running the performance tests in your IDE](https://github.com/osiam/test-suites/wiki/Performance-tests#running-the-performance-tests-in-your-ide) if you want to run your new test right from the JMeter GUI.
 
 ## How to extend the test fixtures
