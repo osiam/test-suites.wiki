@@ -75,7 +75,7 @@ mvn verify [-P local-h2]
 
 Run against a local postgreSQL database
 ```
-mvn verify -P local-postgres:
+mvn verify -P local-postgres
 ```
 
 Running the performance tests against remote targets will be supported soon.
