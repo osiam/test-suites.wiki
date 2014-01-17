@@ -24,6 +24,21 @@ After that start the Jetty server:
 mvn jetty:run -P ide
 ```
 
+You can now run the tests in your IDE but there will be no performance measurement executed.
+To actually run the JMeter performance measurement issue the following command:
+
+```
+mvn package jmeter:gui
+```
+
+In the JMeter GUI open the file `src/test/jmeter/OSIAM Performance Tests.jmx` and run the test plan. To generate the JMeter test run report issue the following command:
+
+```
+mvn xml:transform
+```
+
+The JMeter test results and the generated test run report can be found in the usual folders.
+
 ### Choosing the target database
 
 The performance tests can be run against a H2 or postgreSQL database.
