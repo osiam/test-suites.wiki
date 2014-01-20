@@ -47,7 +47,9 @@ To actually run the JMeter performance measurement issue the following command:
 mvn package jmeter:gui
 ```
 
-In the JMeter GUI open the file `src/test/jmeter/OSIAM Performance Tests.jmx` and run the test plan. To generate the JMeter test run report issue the following command:
+In the JMeter GUI open the file `src/test/jmeter/OSIAM Performance Tests.jmx` and run the test plan. You can see the tests running in the console where you started the server.
+
+To generate the JMeter test run report issue the following command:
 
 ```
 mvn xml:transform
