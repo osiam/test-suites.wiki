@@ -1,6 +1,4 @@
-Info:
-
-If you want to run the OSIAM tests as "deployed" master version all 
+**Info:** If you want to run the OSIAM tests as "deployed" master version all 
 dependencies will be loaded automatically from Maven. 
 
 I you want to run the tests as develop you need to load and to install all depend SNAPSHOT projects by yourself. A description how to do this can be found [here](https://github.com/osiam/test-suites/wiki/Installation#installing-depended-projects).
