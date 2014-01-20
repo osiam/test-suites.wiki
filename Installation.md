@@ -36,7 +36,7 @@ git clone git@github.com:osiam/scim-schema.git
 git clone git@github.com:osiam/server.git
 git clone git@github.com:osiam/connector4java.git
 ```
-Then switch to 3 folders and install them
+Then switch to the 3 crated folders and install the projects
 ```
 - scim-schema, server and connector4java
 ```
