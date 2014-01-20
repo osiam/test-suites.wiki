@@ -84,8 +84,8 @@ Running the performance tests against remote targets will be supported soon.
 
 The performance tests generate two files containing the test results:
 
-* raw JMeter results (*.jtl) under `target/jmeter/results`
-* An HTML report under `target/jmeter-reports`
+* raw JMeter results (*.jtl) under `project folder/test-suites/performance-tests/target/jmeter/results`
+* An HTML report under `project folder/test-suites/performance-tests/target/jmeter-reports`
 
 ## How to add or extend tests
 
