@@ -5,6 +5,7 @@ Chapters:
   - [Running the performance tests in your IDE](https://github.com/osiam/test-suites/wiki/Performance-tests#wiki-running-the-performance-tests-in-your-ide)
   - [Choosing the target database](https://github.com/osiam/test-suites/wiki/Performance-tests#wiki-choosing-the-target-database)
 - [Retrieving test results](https://github.com/osiam/test-suites/wiki/Performance-tests#wiki-retrieving-test-results)
+- [How to modify the test data] (https://github.com/osiam/test-suites/wiki/Performance-tests#wiki-how-to-modify-the-test-data)
 - [How to add or extend tests](https://github.com/osiam/test-suites/wiki/Performance-tests#wiki-how-to-add-or-extend-tests)
   - [Adding new tests](https://github.com/osiam/test-suites/wiki/Performance-tests#wiki-adding-new-tests)
 
