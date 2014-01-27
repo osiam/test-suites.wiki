@@ -89,6 +89,24 @@ The performance tests generate two files containing the test results:
 * raw JMeter results (*.jtl) under `project folder/test-suites/performance-tests/target/jmeter/results`
 * An HTML report under `project folder/test-suites/performance-tests/target/jmeter-reports`
 
+## How to modify the test data
+
+The performance tests fill the database for each test with the dataseed stored in the file src/main/resources/database_seed.xml. To change the amount of Users and Groups you can simply run again the data creation. To do this change the following two variables in the class [org.osiam.tests.performance.tools.TestDataCreation.java](https://github.com/osiam/test-suites/blob/master/performance-tests/src/main/java/org/osiam/tests/performance/tools/TestDataCreation.java):
+
+```
+private static final int NUMBER_USER = 1000;
+private static final int NUMBER_GROUPS = 50;
+```
+to the amount you need.
+
+Now issue the following command:
+
+```
+mvn verify -P tools-generate-test-data
+```
+
+After the profile succeeded the file database_seed.xml will be overridden. (Attention: for more than 1000 Users it will be difficult to open the seed in the most editors because of the filesize).
+
 ## How to add or extend tests
 
 To extend or change the tests edit the corresponding Java source file and re-run the performance tests. To change the test plan issue the following command:
