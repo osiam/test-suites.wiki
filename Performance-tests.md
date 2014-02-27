@@ -116,7 +116,7 @@ To extend or change the tests edit the corresponding Java source file and re-run
 mvn package jmeter:gui
 ```
 
-Then change the test plan as needed. See [Running the performance tests in your IDE](https://github.com/osiam/test-suites/wiki/Performance-tests#running-the-performance-tests-in-your-ide) if you want to test your changes right from the JMeter GUI.
+Then change the test plan as needed. See [Running the performance tests in your IDE](https://github.com/osiam/test-suites/wiki/Performance-tests#wiki-running-the-performance-tests-in-your-ide) if you want to test your changes right from the JMeter GUI.
 
 ### Adding new tests
 
