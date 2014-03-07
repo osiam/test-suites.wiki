@@ -39,13 +39,13 @@ If you choose a **postgreSQL** database make sure it's already running.
 
 After that start the Jetty server:
 
-H2:
+**H2**:
 
 ```
 $ mvn jetty:run -P ide-h2
 ```
 
-postgreSQL
+**postgreSQL**:
 
 mvn jetty:run -P ide-pg
 
