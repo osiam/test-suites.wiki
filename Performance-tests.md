@@ -47,7 +47,9 @@ $ mvn jetty:run -P ide-h2
 
 **postgreSQL**:
 
+```
 mvn jetty:run -P ide-pg
+```
 
 You can now run the tests in your IDE but there will be no performance measurement executed.
 To actually run the JMeter performance measurement issue the following command:
