@@ -27,19 +27,27 @@ See [Retrieving test results](https://github.com/osiam/test-suites/wiki/Performa
 
 ### Running the performance tests in your IDE
 
-To run the performance tests in your IDE you have to manually start the required components. First start the H2 database server:
+To run the performance tests in your IDE you can choose between a H2 or a postgreSQL database. For both databases are maven profiles in the pom.xml configured.
+
+If you choose a **H2** database, you have to start the database by the following command:
 
 ```
 mvn h2:spawn
 ```
 
-**NOTE:** when running the performance tests in your IDE only the H2 database is supported at this time
+If you choose a **postgreSQL** database make sure it's already running.
 
 After that start the Jetty server:
 
+H2:
+
 ```
-mvn jetty:run -P ide
+$ mvn jetty:run -P ide-h2
 ```
+
+postgreSQL
+
+mvn jetty:run -P ide-pg
 
 You can now run the tests in your IDE but there will be no performance measurement executed.
 To actually run the JMeter performance measurement issue the following command:
