@@ -42,7 +42,7 @@ After that start the Jetty server:
 **H2**:
 
 ```
-$ mvn jetty:run -P ide-h2
+mvn jetty:run -P ide-h2
 ```
 
 **postgreSQL**:
