@@ -23,7 +23,7 @@ The OSIAM Stress Tests are written in Java. The memory usage is collected by met
 
 ## Setup
 
-After completing the [Installation](https://github.com/osiam/test-suites/wiki/Installation), you can to register the stress test extension. Simple run the [sql file](https://github.com/osiam/test-suites/blob/master/stress-tests/src/main/resources/sql/complete_setup.sql). This script will also clean database. If you just want to register the extension please run the last section of this file 'Extension data for registration purpose'
+After completing the [Installation](https://github.com/osiam/test-suites/wiki/Installation), you can to register the stress test extension. Simple run the [sql file](https://github.com/osiam/test-suites/blob/master/stress-tests/src/main/resources/sql/extension_registration.sql). This script will also clean database. If you just want to register the extension please run the last section of this file 'Extension data for registration purpose'
 
 ## How to run the stress tests
 
